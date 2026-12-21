@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="MyApp.MainWindow"
+        Title="MyApp (Avalonia)"
+        Width="520" Height="560">
+    <StackPanel Margin="32" Spacing="16" VerticalAlignment="Center">
+        <TextBlock Text="WELCOME" FontSize="13" />
+        <TextBlock x:Name="GreetingText"
+                   Text="Hello, Avalonia!"
+                   FontSize="36" FontWeight="Bold" />
+        <TextBox x:Name="NameBox" Watermark="Type something..." />
+        <Button Content="Say Hello" Click="SayHello_Click" />
+        <StackPanel Orientation="Horizontal" Spacing="12">
+            <Button Content="Light" Click="Light_Click" />
+            <Button Content="Dark" Click="Dark_Click" />
+        </StackPanel>
+        <TextBlock Text="Same app. Same look. Every platform." Opacity="0.7" />
+    </StackPanel>
+</Window>
